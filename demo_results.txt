@@ -1,0 +1,16 @@
+DEMO: CLOUD CLASSIFICATION RESULTS
+==================================================
+
+NOTE: This uses synthetic data for demonstration
+Real performance would differ with actual satellite images
+
+Accuracy:  0.6133
+Precision: 1.0000
+Recall:    0.2162
+
+Confusion Matrix:
+[[38  0]
+ [29  8]]
+
+Model size: 5.40 MB
+Inference time: 54.62 ± 5.74 ms

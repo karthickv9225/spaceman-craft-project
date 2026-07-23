@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Model files
+*.h5
+*.hdf5
+*.pkl
+
+# Data
+data/
+*.TIF
+*.tif
+
+# Results
+results.txt
+confusion_matrix.png
+misclassified_examples.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
